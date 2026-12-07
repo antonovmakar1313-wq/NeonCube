@@ -22,7 +22,7 @@ jobs:
           gradle-version: '8.13'
 
       - name: Unpack Android project
-        run: unzip -q NeonCube_Android16_Enhanced_v2.zip -d buildsrc
+        run: unzip -q NeonCube_Android16_NeonRush_v3.zip -d buildsrc
 
       - name: Build APK
         run: gradle -p buildsrc/NeonCube :app:assembleDebug
